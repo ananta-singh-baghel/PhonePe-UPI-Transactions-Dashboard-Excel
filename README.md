@@ -6,7 +6,7 @@ It shows how much money moved, which apps, banks and states drive volume,
 when people transact, and how healthy the payment success rate is.
 
 ## Dashboard Preview
-![Dashboard Preview](images/dashboard-preview.png)
+![Dashboard Preview](PhonePe%20UPI%20Dashboard.png)
 
 ## Objectives
 - Track total transactions, amount and cashback at a glance
@@ -70,6 +70,7 @@ when people transact, and how healthy the payment success rate is.
 
 ## Author
 Ananta Singh Baghel
+
 LinkedIn: [www.linkedin.com/in/
 ananta-singh-baghel-575821452
 Vanity URL name
