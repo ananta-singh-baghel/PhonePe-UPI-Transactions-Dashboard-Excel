@@ -71,7 +71,4 @@ when people transact, and how healthy the payment success rate is.
 ## Author
 Ananta Singh Baghel
 
-LinkedIn: [www.linkedin.com/in/
-ananta-singh-baghel-575821452
-Vanity URL name
-]
+LinkedIn: [ https://lnkd.in/p/d7icgMJb ]
